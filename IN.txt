@@ -12,7 +12,6 @@
 172.105.52.59:443#🇮🇳印度IN-AS63949-Akamai Connected Cloud / Linode-4
 172.232.85.65:443#🇮🇳印度IN-AS63949-Akamai Connected Cloud / Linode-5
 65.20.80.121:443#🇮🇳印度IN-AS20473-The Constant Company, LLC-3
-4.240.110.47:443#🇮🇳印度IN-AS8075-Microsoft Corporation-3
 72.60.223.48:8443#🇮🇳印度IN-AS47583-HOSTINGER IN-1
 157.20.27.130:8443#🇮🇳印度IN-AS58678-MANNDESHI GURU NET PRIVATE LIMITED-1
 103.111.114.87:443#🇮🇳印度IN-AS8849-Melbikomas UAB-1
@@ -41,4 +40,3 @@
 168.144.154.79:443#🇮🇳印度IN-AS14061-DigitalOcean, LLC-4
 167.71.238.69:443#🇮🇳印度IN-AS14061-DigitalOcean, LLC-5
 168.144.68.202:443#🇮🇳印度IN-AS14061-DigitalOcean, LLC-6
-143.110.188.241:443#🇮🇳印度IN-AS199524-G-Core Labs Customer assignment-1
