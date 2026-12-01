@@ -4,4 +4,3 @@
 179.255.136.73:443#🇺🇸美国US-AS906-DMIT Cloud Services-3
 179.253.254.98:8443#🇺🇸美国US-AS906-DMIT Cloud Services-4
 154.26.190.226:8443#🇺🇸美国US-AS906-DMIT Cloud Services-5
-179.253.224.211:8443#🇺🇸美国US-AS906-DMIT Cloud Services-6
